@@ -1,0 +1,135 @@
+import type { ShareablePdfReportData } from '@/types/pdfBrief'
+
+export const MOCK_SHAREABLE_PDF_REPORT: ShareablePdfReportData = {
+  title: 'GymCo OOH Recommendation',
+  subtitle: 'Shareable buying report for a 4-week premium gym launch flight',
+  generatedAt: 'Mock report - May 2026',
+  market: 'Singapore',
+  campaign: 'MOVE BETTER launch flight',
+  score: 86,
+  mediaAssets: [
+    {
+      id: 'mock-creative-a',
+      title: 'GymCo MOVE BETTER creative',
+      kind: 'Creative mockup',
+      imageUrl: '/billboard-creative.svg',
+      caption: 'Primary creative variant used for visibility, fast-read, and CTA diagnostics.',
+    },
+    {
+      id: 'mock-scene-orchard',
+      title: 'Orchard MRT street context',
+      kind: 'Scene evidence',
+      imageUrl: '/mock.png',
+      caption: 'Street-level context used to evaluate occlusion, approach angle, and pedestrian dwell.',
+    },
+    {
+      id: 'mock-optimized-creative',
+      title: 'Optimized creative direction',
+      kind: 'Recommended asset',
+      imageUrl: '/billboard-halo.svg',
+      caption: 'Simplified high-contrast direction recommended for short dwell and mixed lighting.',
+    },
+  ],
+  purchaseDetails: [
+    {
+      id: 'orchard-mrt',
+      location: 'Orchard MRT',
+      listing: 'Premium digital spectacular',
+      format: 'Digital billboard',
+      price: 'SGD 4,800',
+      reach: '59,368 weekly',
+      score: '86/100',
+    },
+    {
+      id: 'bugis-junction',
+      location: 'Bugis Junction',
+      listing: 'Transit shelter network',
+      format: 'Bus shelter',
+      price: 'SGD 3,200',
+      reach: '47,724 weekly',
+      score: '74/100',
+    },
+    {
+      id: 'marina-bay',
+      location: 'Marina Bay',
+      listing: 'Waterfront wallscape',
+      format: 'Static wallscape',
+      price: 'SGD 6,400',
+      reach: '72,734 weekly',
+      score: '91/100',
+    },
+  ],
+  mediaFeedback: [
+    {
+      id: 'visibility',
+      label: 'Visibility',
+      value: '78%',
+      detail: 'Likely approach path sees the board across 142m with only light tree canopy interference.',
+    },
+    {
+      id: 'readability',
+      label: 'Readability',
+      value: '88/100',
+      detail: 'The headline holds at distance; CTA should remain secondary and larger than the current mock.',
+    },
+    {
+      id: 'clutter',
+      label: 'Environment clutter',
+      value: '42/100',
+      detail: 'Retail signage competes at the lower edge, but the primary message remains clear.',
+    },
+    {
+      id: 'creative-fit',
+      label: 'Creative fit',
+      value: 'Good',
+      detail: 'High-contrast gym positioning fits the commute and taxi queue audience moments.',
+    },
+  ],
+  audienceAnalysis: [
+    {
+      id: 'pedestrian-commute',
+      label: 'Pedestrian commute',
+      value: '76%',
+      detail: 'Walking context with 8.4s average dwell and strong headline retention.',
+    },
+    {
+      id: 'taxi-queue',
+      label: 'Taxi queue',
+      value: '89%',
+      detail: 'Waiting context with 21.7s dwell, making QR or app CTA feasible.',
+    },
+    {
+      id: 'retail-shopper',
+      label: 'Retail shopper',
+      value: '81%',
+      detail: 'Shopping context supports brand recall and nearby gym trial intent.',
+    },
+    {
+      id: 'driver-approach',
+      label: 'Driver approach',
+      value: '42%',
+      detail: 'Short 3.8s exposure means the message should stay under five words.',
+    },
+  ],
+  interviews: [
+    {
+      id: 'interview-a',
+      participant: 'Pedestrian commute',
+      context: 'Walking past Orchard MRT',
+      quote: 'The headline is quick to understand. I would notice it if the logo stayed large.',
+    },
+    {
+      id: 'interview-b',
+      participant: 'Taxi queue',
+      context: 'Waiting near pickup lane',
+      quote: 'There is enough time to scan a code, but the offer needs to be more specific.',
+    },
+    {
+      id: 'interview-c',
+      participant: 'Retail shopper',
+      context: 'Weekend shopping flow',
+      quote: 'The gym message works here because it feels close by, not like a generic brand ad.',
+    },
+  ],
+  finalRecommendation: 'Buy Orchard MRT as the primary placement for the GymCo launch. It balances high visibility, strong commute relevance, and manageable clutter risk. Use Bugis Junction as a frequency extension if budget remains, and keep Marina Bay as an optional premium reach buy only if creative production can support the larger format.',
+}

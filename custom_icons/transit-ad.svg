@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1500">
+  <!-- Outer frame rectangle -->
+  <rect x="100" y="100" width="1300" height="980" rx="60" fill="#ffffff"/>
+  <!-- Inner cutout (content area) — compound path -->
+  <path d="
+    M100,100 L1400,100 Q1460,100 1460,160 L1460,1080 Q1460,1140 1400,1140 L100,1140 Q40,1140 40,1080 L40,160 Q40,100 100,100 Z
+    M160,180 L160,1060 L1340,1060 L1340,180 Z
+  " fill-rule="evenodd" fill="#ffffff"/>
+  <!-- Content lines (ad copy suggestions) inside the panel -->
+  <!-- Line 1 (headline) -->
+  <rect x="220" y="260" width="700" height="80" rx="20" fill="#ffffff"/>
+  <!-- Line 2 (subheadline) -->
+  <rect x="220" y="400" width="560" height="60" rx="16" fill="#ffffff"/>
+  <!-- Line 3 (body text) -->
+  <rect x="220" y="510" width="860" height="50" rx="14" fill="#ffffff"/>
+  <rect x="220" y="580" width="760" height="50" rx="14" fill="#ffffff"/>
+  <!-- Star burst / banner corner (top-right) -->
+  <polygon points="1100,180 1340,180 1340,420" fill="#ffffff"/>
+  <!-- Star in corner -->
+  <polygon points="1320,200 1340,260 1290,225 1340,190 1310,250" fill="#ffffff"/>
+  <!-- Anchor pole -->
+  <rect x="700" y="1140" width="100" height="280" fill="#ffffff"/>
+  <polygon points="700,1420 800,1420 750,1490" fill="#ffffff"/>
+</svg>
