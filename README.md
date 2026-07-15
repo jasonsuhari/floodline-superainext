@@ -2,6 +2,12 @@
 
 > **An AI agent that replans your city after a disaster — before reality gets a vote.**
 
+[GitHub repository](https://github.com/jasonsuhari/floodline-superainext) ·
+[Jason Matthew Suhari](https://www.jasonsuhari.com)
+
+Faultline is an agentic flood-resilience and urban-planning platform created by
+Jason Matthew Suhari for SuperAI NEXT 2026.
+
 ---
 
 ## The Problem
@@ -166,8 +172,8 @@ The platform is built to extend beyond flooding. The city enrichment pipeline, s
 ## Getting Started
 
 ```bash
-git clone https://github.com/[handle]/[repo]
-cd [repo]
+git clone https://github.com/jasonsuhari/floodline-superainext.git
+cd floodline-superainext
 npm install
 # Configure .env.local:
 #   NEXT_PUBLIC_MAPBOX_TOKEN
